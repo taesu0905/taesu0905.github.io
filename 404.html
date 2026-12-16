@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>페이지를 찾을 수 없음</title>
+<meta name="robots" content="noindex">
+<script>
+// 예전 스키 대시보드 주소(/ski-slope-dashboard/...)로 온 경우 새 주소의 같은 경로로 보낸다.
+var p = location.pathname, pre = "/ski-slope-dashboard";
+if (p === pre || p.indexOf(pre + "/") === 0) {
+  location.replace("https://ski.oct21.workers.dev" + (p.slice(pre.length) || "/") + location.search + location.hash);
+}
+</script>
+</head>
+<body>
+<p>페이지를 찾을 수 없습니다.</p>
+</body>
+</html>
